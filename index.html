@@ -1,0 +1,3043 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday, Baby Abe • Dec 31 💜✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* ==========================================================================
+       LAVENDER HAZE & DAYLIGHT • DREAMY PASTEL PURPLE & GOLDEN SUNBEAM PALETTE
+       ========================================================================== */
+
+      .lock-screen {
+        position: fixed;
+        inset: 0;
+        z-index: 65;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background:
+          radial-gradient(
+            circle at 80% 15%,
+            rgba(253, 230, 138, 0.24) 0%,
+            transparent 45%
+          ),
+          linear-gradient(
+            160deg,
+            rgba(34, 18, 66, 0.92),
+            rgba(58, 31, 110, 0.94)
+          );
+        backdrop-filter: blur(12px);
+        transition: opacity 0.45s ease;
+      }
+
+      .lock-screen.is-unlocked {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .lock-card {
+        width: 100%;
+        max-width: 390px;
+        padding: 28px 24px;
+        border-radius: 26px;
+        text-align: center;
+        background: linear-gradient(
+          155deg,
+          rgba(255, 255, 255, 0.96),
+          rgba(245, 240, 255, 0.94)
+        );
+        color: #3b1c63;
+        border: 2px solid #fde68a;
+        box-shadow: 0 24px 60px rgba(14, 4, 32, 0.6);
+      }
+
+      .lock-badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 9999px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        background: #f3e8ff;
+        color: #6b21a8;
+        margin-bottom: 10px;
+      }
+
+      .lock-hint {
+        font-size: 0.85rem;
+        color: #5b21b6;
+        margin: 8px 0 18px;
+        line-height: 1.45;
+      }
+
+      #lock-form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      #lock-input {
+        padding: 12px 14px;
+        border-radius: 14px;
+        border: 1.5px solid #d8b4fe;
+        font-family: "Quicksand", sans-serif;
+        font-size: 1rem;
+        font-weight: 700;
+        text-align: center;
+        color: #3b1c63;
+        outline: none;
+        transition:
+          border-color 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      #lock-input:focus {
+        border-color: #7e22ce;
+        box-shadow: 0 0 0 3px rgba(126, 34, 206, 0.16);
+      }
+
+      .lock-error {
+        min-height: 20px;
+        margin-top: 10px;
+        font-size: 0.84rem;
+        font-weight: 700;
+        color: #be123c;
+      }
+
+      .letter-locked {
+        filter: blur(14px);
+        pointer-events: none;
+        user-select: none;
+      }
+
+      @keyframes shakeCard {
+        0%,
+        100% {
+          transform: translateX(0);
+        }
+        20%,
+        60% {
+          transform: translateX(-8px);
+        }
+        40%,
+        80% {
+          transform: translateX(8px);
+        }
+      }
+
+      .lock-shake {
+        animation: shakeCard 0.36s ease;
+      }
+
+      :root {
+        --bg-deep: #221242;
+        --bg-mid: #3a1f6e;
+        --lavender-soft: #f5f0ff;
+        --lavender-mid: #e9d8fd;
+        --lavender-glow: #d6bcfa;
+        --periwinkle: #c4b5fd;
+        --daylight-cream: #fef6e4;
+        --daylight-gold: #fde68a;
+        --daylight-amber: #f59e0b;
+        --ink-plum: #3b1c63;
+      }
+
+      * {
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Quicksand", sans-serif;
+        background:
+          radial-gradient(
+            circle at 85% 12%,
+            rgba(254, 246, 228, 0.32) 0%,
+            transparent 45%
+          ),
+          radial-gradient(
+            circle at 15% 22%,
+            rgba(196, 181, 253, 0.35) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 50% 85%,
+            rgba(167, 139, 250, 0.25) 0%,
+            transparent 55%
+          ),
+          linear-gradient(160deg, #2b1554 0%, #3d2173 46%, #241147 100%);
+        color: var(--lavender-soft);
+        overflow-x: hidden;
+        position: relative;
+      }
+
+      .font-poem {
+        font-family: "Cormorant Garamond", serif;
+      }
+
+      .font-handwriting {
+        font-family: "Caveat", cursive;
+      }
+
+      .font-script {
+        font-family: "Great Vibes", cursive;
+      }
+
+      /* ==========================================================================
+       DRIFTING LAVENDER HAZE CLOUDS & STARDUST CANVAS
+       ========================================================================== */
+      .haze-layer {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: 0;
+      }
+
+      .haze-cloud {
+        position: absolute;
+        border-radius: 9999px;
+        filter: blur(55px);
+        opacity: 0.42;
+        animation: floatHaze 18s ease-in-out infinite alternate;
+      }
+
+      .haze-1 {
+        width: 340px;
+        height: 220px;
+        background: #c084fc;
+        top: 6%;
+        left: -6%;
+      }
+
+      .haze-2 {
+        width: 380px;
+        height: 240px;
+        background: #fde68a;
+        top: 18%;
+        right: -8%;
+        opacity: 0.25;
+        animation-duration: 22s;
+      }
+
+      .haze-3 {
+        width: 420px;
+        height: 260px;
+        background: #a78bfa;
+        bottom: 8%;
+        left: 12%;
+        animation-duration: 25s;
+      }
+
+      @keyframes floatHaze {
+        0% {
+          transform: translate(0px, 0px) scale(1);
+        }
+        100% {
+          transform: translate(35px, -25px) scale(1.12);
+        }
+      }
+
+      #magic-canvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+      }
+
+      /* ==========================================================================
+       LAYOUT & GLASSMORPHIC CARDS
+       ========================================================================== */
+      .top-bar {
+        position: relative;
+        z-index: 20;
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 18px 16px 6px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .main-wrap {
+        position: relative;
+        z-index: 10;
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 16px 16px 64px;
+        transition: filter 0.45s ease;
+      }
+
+      .glass-card {
+        background: rgba(52, 27, 99, 0.56);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1.5px solid rgba(233, 216, 253, 0.34);
+        border-radius: 28px;
+        box-shadow:
+          0 20px 50px rgba(17, 7, 38, 0.45),
+          inset 0 0 28px rgba(254, 246, 228, 0.08);
+      }
+
+      /* ==========================================================================
+       MUSIC PILL & TAYLOR SWIFT FRIENDSHIP BRACELET BANNER
+       ========================================================================== */
+      .top-controls-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+      }
+
+      .music-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(41, 19, 82, 0.78);
+        border: 1.5px solid rgba(253, 230, 138, 0.48);
+        color: var(--lavender-soft);
+        padding: 8px 18px;
+        border-radius: 9999px;
+        font-family: "Quicksand", sans-serif;
+        font-size: 0.85rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 8px 24px rgba(15, 5, 34, 0.35);
+        backdrop-filter: blur(12px);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease,
+          background 0.25s ease;
+      }
+
+      .music-pill:hover {
+        transform: translateY(-2px);
+        background: rgba(65, 32, 125, 0.88);
+        box-shadow: 0 10px 26px rgba(253, 230, 138, 0.28);
+      }
+
+      .eq-bars {
+        display: inline-flex;
+        align-items: flex-end;
+        gap: 2.5px;
+        height: 14px;
+      }
+
+      .eq-bar {
+        width: 3px;
+        height: 4px;
+        border-radius: 9999px;
+        background: var(--daylight-gold);
+      }
+
+      .eq-playing .eq-bar:nth-child(1) {
+        animation: eqBounce 0.6s infinite ease-in-out;
+      }
+      .eq-playing .eq-bar:nth-child(2) {
+        animation: eqBounce 0.48s infinite ease-in-out 0.12s;
+      }
+      .eq-playing .eq-bar:nth-child(3) {
+        animation: eqBounce 0.72s infinite ease-in-out 0.24s;
+      }
+      .eq-playing .eq-bar:nth-child(4) {
+        animation: eqBounce 0.54s infinite ease-in-out 0.08s;
+      }
+
+      @keyframes eqBounce {
+        0%,
+        100% {
+          height: 4px;
+        }
+        50% {
+          height: 14px;
+        }
+      }
+
+      .bracelet-track {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 8px 14px;
+        border-radius: 9999px;
+        background: rgba(39, 17, 79, 0.55);
+        border: 1px solid rgba(214, 188, 250, 0.28);
+        backdrop-filter: blur(10px);
+      }
+
+      .bead {
+        width: 24px;
+        height: 24px;
+        border-radius: 9999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.72rem;
+        font-weight: 700;
+        user-select: none;
+        cursor: pointer;
+        transition:
+          transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+          box-shadow 0.25s ease;
+        box-shadow:
+          0 3px 7px rgba(17, 6, 36, 0.35),
+          inset 0 2px 3px rgba(255, 255, 255, 0.8);
+      }
+
+      .bead:hover {
+        transform: translateY(-5px) scale(1.18) rotate(-6deg);
+        box-shadow:
+          0 6px 14px rgba(253, 230, 138, 0.8),
+          inset 0 2px 3px rgba(255, 255, 255, 0.95);
+      }
+
+      .bead-pearl {
+        background: linear-gradient(145deg, #ffffff, #f3e8ff);
+        color: var(--ink-plum);
+        border: 1px solid #d8b4fe;
+      }
+
+      .bead-lavender {
+        background: linear-gradient(145deg, #e9d8fd, #c4b5fd);
+        color: var(--ink-plum);
+        border: 1px solid #ffffff;
+      }
+
+      .bead-gold {
+        background: linear-gradient(145deg, #fef6e4, #fde68a);
+        color: #78350f;
+        border: 1px solid #ffffff;
+      }
+
+      @media (min-width: 640px) {
+        .bead {
+          width: 27px;
+          height: 27px;
+          font-size: 0.78rem;
+        }
+        .bracelet-track {
+          gap: 5px;
+        }
+      }
+
+      /* ==========================================================================
+       STAGE 1: PASTEL LAVENDER ENVELOPE & WAX SEAL
+       ========================================================================== */
+      .envelope-stage {
+        min-height: 72vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 16px;
+      }
+
+      .era-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(254, 246, 228, 0.14);
+        border: 1px solid rgba(253, 230, 138, 0.45);
+        color: var(--daylight-gold);
+        padding: 6px 16px;
+        border-radius: 9999px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .hero-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(2.1rem, 5.5vw, 3.4rem);
+        font-weight: 700;
+        line-height: 1.12;
+        margin: 0;
+        background: linear-gradient(
+          95deg,
+          #f5f0ff 0%,
+          #fde68a 52%,
+          #e9d8fd 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        filter: drop-shadow(0 4px 16px rgba(18, 7, 38, 0.45));
+      }
+
+      .hero-sub {
+        margin: 0;
+        max-width: 480px;
+        font-size: 0.96rem;
+        color: #e9d8fd;
+        line-height: 1.5;
+      }
+
+      .fern-hint-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(45, 22, 87, 0.75);
+        border: 1px solid rgba(214, 188, 250, 0.4);
+        padding: 9px 16px;
+        border-radius: 18px;
+        font-size: 0.84rem;
+        color: #f5f0ff;
+        max-width: 390px;
+        box-shadow: 0 10px 25px rgba(16, 6, 36, 0.35);
+      }
+
+      .envelope-wrapper {
+        width: 100%;
+        max-width: 440px;
+        perspective: 1200px;
+        cursor: pointer;
+        user-select: none;
+        margin-top: 4px;
+        transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .envelope-wrapper:hover {
+        transform: translateY(-6px) scale(1.02);
+      }
+
+      .envelope-body {
+        position: relative;
+        height: 270px;
+        border-radius: 28px;
+        background: linear-gradient(
+          135deg,
+          #a78bfa 0%,
+          #8b5cf6 52%,
+          #d97706 135%
+        );
+        border: 2px solid rgba(254, 246, 228, 0.75);
+        box-shadow:
+          0 24px 55px rgba(14, 4, 32, 0.55),
+          0 0 40px rgba(214, 188, 250, 0.42);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        overflow: hidden;
+      }
+
+      .envelope-flap {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 56%;
+        background: linear-gradient(180deg, #c4b5fd 0%, #9333ea 100%);
+        clip-path: polygon(0 0, 50% 88%, 100% 0);
+        transform-origin: top center;
+        transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 3;
+        border-bottom: 2px solid rgba(254, 246, 228, 0.7);
+      }
+
+      .envelope-open .envelope-flap {
+        transform: rotateX(180deg);
+        z-index: 0;
+      }
+
+      .wax-seal {
+        position: relative;
+        z-index: 10;
+        width: 88px;
+        height: 88px;
+        border-radius: 9999px;
+        background: radial-gradient(
+          circle at 30% 30%,
+          #f5f0ff,
+          #8b5cf6 58%,
+          #4c1d95 100%
+        );
+        border: 3px solid var(--daylight-gold);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow:
+          0 8px 22px rgba(21, 7, 46, 0.6),
+          0 0 26px rgba(253, 230, 138, 0.88);
+        animation: sealGlow 2.4s infinite ease-in-out;
+        transition: transform 0.3s ease;
+      }
+
+      .wax-seal:hover {
+        transform: scale(1.1) rotate(8deg);
+      }
+
+      @keyframes sealGlow {
+        0%,
+        100% {
+          box-shadow:
+            0 8px 22px rgba(21, 7, 46, 0.6),
+            0 0 18px rgba(233, 216, 253, 0.75);
+        }
+        50% {
+          box-shadow:
+            0 8px 28px rgba(21, 7, 46, 0.7),
+            0 0 36px rgba(253, 230, 138, 1);
+        }
+      }
+
+      /* ==========================================================================
+       STAGE 2: OPENED LETTER SECTIONS
+       ========================================================================== */
+      .letter-stage {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      .fade-in-up {
+        animation: fadeInUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(24px) scale(0.98);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      /* Chibi Fern Companion Card */
+      .fern-card {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      @media (min-width: 640px) {
+        .fern-card {
+          flex-direction: row;
+          padding: 28px;
+          gap: 26px;
+        }
+      }
+
+      .fern-avatar-wrap {
+        position: relative;
+        flex-shrink: 0;
+        cursor: pointer;
+        animation: floatChibi 3.4s ease-in-out infinite;
+      }
+
+      @keyframes floatChibi {
+        0%,
+        100% {
+          transform: translateY(0px) rotate(-1.5deg);
+        }
+        50% {
+          transform: translateY(-7px) rotate(1.5deg);
+        }
+      }
+
+      .fern-wiggle {
+        animation: poutWiggle 0.45s ease-in-out !important;
+      }
+
+      @keyframes poutWiggle {
+        0%,
+        100% {
+          transform: rotate(0deg) scale(1);
+        }
+        25% {
+          transform: rotate(-6deg) scale(1.05);
+        }
+        75% {
+          transform: rotate(6deg) scale(1.05);
+        }
+      }
+
+      .fern-frame {
+        width: 148px;
+        height: 164px;
+        border-radius: 26px;
+        background: linear-gradient(
+          180deg,
+          rgba(139, 92, 246, 0.45) 0%,
+          rgba(46, 16, 101, 0.85) 100%
+        );
+        border: 2px solid rgba(233, 216, 253, 0.5);
+        padding: 8px;
+        box-shadow: 0 14px 30px rgba(17, 6, 38, 0.45);
+        transition: border-color 0.25s ease;
+      }
+
+      .fern-avatar-wrap:hover .fern-frame {
+        border-color: var(--daylight-gold);
+      }
+
+      .fern-tag {
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(90deg, #8b5cf6, #d97706);
+        color: #ffffff;
+        font-size: 0.7rem;
+        font-weight: 700;
+        padding: 3px 12px;
+        border-radius: 9999px;
+        border: 1.5px solid var(--daylight-gold);
+        white-space: nowrap;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      }
+
+      .fern-bubble {
+        background: rgba(37, 16, 77, 0.78);
+        border: 1px solid rgba(214, 188, 250, 0.38);
+        border-radius: 20px;
+        padding: 16px 20px;
+        font-size: 0.96rem;
+        line-height: 1.6;
+        color: var(--lavender-soft);
+        transition: opacity 0.18s ease;
+      }
+
+      /* Buttons */
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: linear-gradient(
+          135deg,
+          #9333ea 0%,
+          #7c3aed 55%,
+          #d97706 140%
+        );
+        border: 1.5px solid rgba(254, 246, 228, 0.8);
+        color: #ffffff;
+        font-family: "Quicksand", sans-serif;
+        font-weight: 700;
+        font-size: 0.88rem;
+        padding: 10px 20px;
+        border-radius: 9999px;
+        cursor: pointer;
+        box-shadow: 0 8px 22px rgba(124, 58, 237, 0.45);
+        transition:
+          transform 0.22s ease,
+          box-shadow 0.22s ease,
+          filter 0.22s ease;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px) scale(1.02);
+        box-shadow: 0 12px 26px rgba(253, 230, 138, 0.45);
+        filter: brightness(1.07);
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: rgba(67, 34, 128, 0.72);
+        border: 1.5px solid rgba(253, 230, 138, 0.42);
+        color: var(--daylight-gold);
+        font-family: "Quicksand", sans-serif;
+        font-weight: 700;
+        font-size: 0.88rem;
+        padding: 10px 20px;
+        border-radius: 9999px;
+        cursor: pointer;
+        transition:
+          transform 0.22s ease,
+          background 0.22s ease;
+      }
+
+      .btn-secondary:hover {
+        transform: translateY(-2px);
+        background: rgba(88, 45, 166, 0.85);
+      }
+
+      /* ==========================================================================
+       ENCHANTED VELLUM POEM & BIRTHDAY LETTER CARDS
+       ========================================================================== */
+      .keepsake-poem-card {
+        background: linear-gradient(
+          155deg,
+          #a875ff 0%,
+          #9353ff 52%,
+          #7e3af2 100%
+        );
+        color: #1e0b36;
+        border: 2.5px solid rgba(254, 246, 228, 0.78);
+        border-radius: 30px;
+        padding: 32px 24px;
+        box-shadow:
+          0 22px 50px rgba(17, 7, 38, 0.48),
+          0 0 0 6px rgba(214, 188, 250, 0.25);
+        position: relative;
+        overflow: hidden;
+      }
+
+      @media (min-width: 640px) {
+        .keepsake-poem-card {
+          padding: 44px 52px;
+        }
+      }
+
+      .keepsake-poem-title {
+        font-family: "Great Vibes", cursive;
+        font-size: clamp(2.25rem, 5.5vw, 3.1rem);
+        color: #1a0830;
+        margin: 0 0 22px;
+        font-weight: 400;
+        line-height: 1.15;
+      }
+
+      .keepsake-poem-stanza {
+        margin-bottom: 20px;
+      }
+
+      .keepsake-poem-line {
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: clamp(1.2rem, 2.8vw, 1.44rem);
+        font-weight: 600;
+        line-height: 1.62;
+        color: #1a0830;
+        margin: 1px 0;
+      }
+
+      .keepsake-poem-signoff {
+        margin-top: 26px;
+        text-align: right;
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-weight: 700;
+        font-size: 1.15rem;
+        color: #1a0830;
+      }
+
+      .poem-parchment {
+        background: linear-gradient(
+          155deg,
+          #ffffff 0%,
+          #f8f3ff 54%,
+          #fef6e4 100%
+        );
+        color: var(--ink-plum);
+        border: 2.5px solid var(--lavender-mid);
+        border-radius: 30px;
+        padding: 28px 22px;
+        box-shadow:
+          0 22px 50px rgba(17, 7, 38, 0.48),
+          0 0 0 6px rgba(253, 230, 138, 0.22);
+        position: relative;
+      }
+
+      @media (min-width: 640px) {
+        .poem-parchment {
+          padding: 44px 48px;
+        }
+      }
+
+      .lyric-ribbon {
+        background: linear-gradient(
+          90deg,
+          rgba(233, 216, 253, 0.65),
+          rgba(254, 246, 228, 0.95),
+          rgba(233, 216, 253, 0.65)
+        );
+        border: 1px solid rgba(217, 119, 6, 0.28);
+        border-radius: 18px;
+        padding: 12px 18px;
+        text-align: center;
+        margin-bottom: 24px;
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: 1.12rem;
+        font-weight: 600;
+        color: #4c1d95;
+      }
+
+      .poem-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        border-bottom: 1.5px solid #e9d8fd;
+        padding-bottom: 16px;
+        margin-bottom: 26px;
+      }
+
+      .letter-paragraphs {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        text-align: left;
+      }
+
+      .stanza-block {
+        opacity: 0;
+        transform: translateY(12px);
+        transition:
+          opacity 0.75s ease,
+          transform 0.75s ease;
+      }
+
+      .stanza-block.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .letter-paragraph-text {
+        font-family: "Quicksand", sans-serif;
+        font-size: clamp(0.98rem, 2.2vw, 1.08rem);
+        line-height: 1.82;
+        color: #2e1065;
+        margin: 0;
+        font-weight: 500;
+      }
+
+      .letter-paragraph-text.greeting-highlight {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(1.38rem, 3.2vw, 1.7rem);
+        font-weight: 700;
+        color: #6b21a8;
+      }
+
+      .poem-footer {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1.5px solid #e9d8fd;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 14px;
+      }
+
+      /* ==========================================================================
+       POLAROID SCRAPBOOK & LIGHTBOX MODAL
+       ========================================================================== */
+      .polaroid-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-top: 20px;
+      }
+
+      @media (min-width: 560px) {
+        .polaroid-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 820px) {
+        .polaroid-grid {
+          grid-template-columns: repeat(4, 1fr);
+          gap: 18px;
+        }
+      }
+
+      .polaroid-card {
+        background: #ffffff;
+        padding: 12px 12px 18px;
+        border-radius: 18px;
+        border: 1.5px solid #f3e8ff;
+        box-shadow: 0 12px 28px rgba(17, 7, 38, 0.38);
+        color: var(--ink-plum);
+        position: relative;
+        cursor: pointer;
+        transition:
+          transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.35s ease;
+      }
+
+      .polaroid-card:hover {
+        transform: translateY(-8px) rotate(0deg) scale(1.04) !important;
+        box-shadow: 0 20px 40px rgba(253, 230, 138, 0.45);
+        z-index: 15;
+      }
+
+      .washi-tape {
+        position: absolute;
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%) rotate(-2deg);
+        width: 64px;
+        height: 19px;
+        background: linear-gradient(
+          90deg,
+          rgba(214, 188, 250, 0.88),
+          rgba(253, 230, 138, 0.88)
+        );
+        border-left: 1px dashed rgba(255, 255, 255, 0.85);
+        border-right: 1px dashed rgba(255, 255, 255, 0.85);
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+        z-index: 5;
+      }
+
+      .polaroid-photo-box {
+        width: 100%;
+        aspect-ratio: 4 / 4.2;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #f5f0ff;
+      }
+
+      .polaroid-photo-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.45s ease;
+      }
+
+      .polaroid-card:hover .polaroid-photo-box img {
+        transform: scale(1.06);
+      }
+
+      /* ==========================================================================
+       CANDLE FLICKER & SECRET WISH BOX
+       ========================================================================== */
+      .candle-flame {
+        transform-origin: bottom center;
+        animation: candleFlicker 0.8s infinite ease-in-out;
+      }
+
+      @keyframes candleFlicker {
+        0%,
+        100% {
+          transform: scale(1) rotate(-2deg);
+          opacity: 1;
+        }
+        50% {
+          transform: scale(1.12, 0.94) rotate(2deg);
+          opacity: 0.92;
+        }
+      }
+
+      .secret-wish-card {
+        max-width: 520px;
+        margin: 16px auto 0;
+        background: linear-gradient(
+          135deg,
+          rgba(46, 16, 101, 0.92),
+          rgba(76, 29, 149, 0.88)
+        );
+        border: 2px solid rgba(253, 230, 138, 0.72);
+        border-radius: 22px;
+        padding: 18px 22px;
+        box-shadow: 0 14px 32px rgba(15, 5, 34, 0.45);
+      }
+
+      /* Lightbox Modal */
+      .lightbox-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 60;
+        background: rgba(24, 10, 48, 0.86);
+        backdrop-filter: blur(12px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+      }
+
+      .lightbox-box {
+        background: #ffffff;
+        border-radius: 26px;
+        padding: 18px;
+        max-width: 420px;
+        width: 100%;
+        border: 3px solid var(--daylight-gold);
+        text-align: center;
+        color: var(--ink-plum);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      }
+
+      .lightbox-box img {
+        width: 100%;
+        max-height: 60vh;
+        object-fit: cover;
+        border-radius: 16px;
+      }
+
+      /* Toast Notification */
+      .toast-pill {
+        position: fixed;
+        bottom: 22px;
+        left: 50%;
+        transform: translate(-50%, 16px);
+        z-index: 70;
+        background: rgba(39, 17, 79, 0.95);
+        border: 1.5px solid rgba(253, 230, 138, 0.7);
+        color: var(--lavender-soft);
+        padding: 10px 20px;
+        border-radius: 9999px;
+        font-size: 0.84rem;
+        font-weight: 700;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          opacity 0.3s ease,
+          transform 0.3s ease;
+      }
+
+      .toast-pill.show {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Soft Drifting Lavender Haze Clouds -->
+    <div class="haze-layer" aria-hidden="true">
+      <div class="haze-cloud haze-1"></div>
+      <div class="haze-cloud haze-2"></div>
+      <div class="haze-cloud haze-3"></div>
+    </div>
+
+    <!-- Stardust & Pastel Petal Canvas -->
+    <canvas id="magic-canvas"></canvas>
+
+    <!-- Optional Local MP3 Audio Player -->
+    <audio id="custom-audio-player" loop preload="auto"></audio>
+
+    <!-- ========================================================================
+       PRIVATE PASSCODE LOCK SCREEN
+       ======================================================================== -->
+    <div
+      id="lock-screen"
+      class="lock-screen"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lock-title"
+    >
+      <div id="lock-card" class="lock-card">
+        <span class="lock-badge">🔒 Private Birthday Vault</span>
+        <h2
+          id="lock-title"
+          class="font-poem"
+          style="margin: 4px 0 0; font-size: 1.85rem; color: #3b1c63"
+        >
+          For Baby Abe Only 💜
+        </h2>
+        <p id="lock-hint-text" class="lock-hint">
+          Enter your special birthday passcode to unlock your poem &amp; letter
+          ✨
+        </p>
+
+        <form id="lock-form" onsubmit="handleUnlockSubmit(event)">
+          <input
+            id="lock-input"
+            type="password"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="Enter passcode..."
+            aria-label="Birthday passcode"
+            required
+          />
+          <button type="submit" class="btn-primary" style="width: 100%">
+            <span>🗝️</span>
+            <span>Unlock Birthday Surprise</span>
+          </button>
+        </form>
+
+        <div id="lock-error" class="lock-error" role="alert"></div>
+      </div>
+    </div>
+
+    <!-- ========================================================================
+       TOP HEADER: DAYLIGHT MUSIC PLAYER & LAVENDER HAZE FRIENDSHIP BRACELET
+       ======================================================================== -->
+    <header class="top-bar">
+      <div class="top-controls-row">
+        <button
+          id="music-toggle-btn"
+          class="music-pill"
+          onclick="toggleMusicBox()"
+        >
+          <span>💿</span>
+          <span id="music-label">Play "Daylight"</span>
+          <span id="eq-bars" class="eq-bars">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </span>
+        </button>
+
+        <button
+          id="relock-btn"
+          class="music-pill hidden"
+          onclick="lockLetter()"
+          title="Lock letter again"
+        >
+          <span>🔒</span>
+          <span>Lock</span>
+        </button>
+      </div>
+
+      <!-- Friendship Bracelet: L-A-V-E-N-D-E-R • 1-2/3-1 • D-A-Y-L-I-G-H-T -->
+      <div
+        id="friendship-bracelet"
+        class="bracelet-track"
+        aria-label="Lavender 12/31 Daylight Friendship Bracelet"
+      ></div>
+    </header>
+
+    <main id="protected-content" class="main-wrap letter-locked">
+      <!-- ======================================================================
+         STAGE 1: THE LAVENDER HAZE & DAYLIGHT WAX-SEALED ENVELOPE
+         ====================================================================== -->
+      <section id="envelope-stage" class="envelope-stage">
+        <div class="era-badge">
+          <span>💜</span>
+          <span>LAVENDER HAZE • GOLDEN LIKE DAYLIGHT</span>
+          <span>✨</span>
+        </div>
+
+        <h1 class="hero-title">
+          Happy Birthday, <span id="envelope-her-name">Baby Abe</span>!
+        </h1>
+
+        <p class="hero-sub">
+          A birthday poem &amp; letter wrapped in lavender haze and golden
+          daylight, written specially for your special day on December 31...
+        </p>
+
+        <div class="fern-hint-pill">
+          <span style="font-size: 1.3rem">🔮</span>
+          <span style="text-align: left">
+            <strong style="color: #fde68a">Fern:</strong> "I brought lavender
+            magic for Baby Abe's December 31st birthday. Tap the wax seal to
+            open your letter."
+          </span>
+        </div>
+
+        <div
+          id="envelope-card"
+          class="envelope-wrapper"
+          onclick="openEnvelope()"
+        >
+          <div class="envelope-body">
+            <div class="envelope-flap"></div>
+
+            <span
+              style="
+                position: absolute;
+                top: 14px;
+                left: 18px;
+                font-size: 1.2rem;
+              "
+              >🦋</span
+            >
+            <span
+              style="
+                position: absolute;
+                top: 14px;
+                right: 18px;
+                font-size: 1.2rem;
+              "
+              >✨</span
+            >
+            <span
+              style="
+                position: absolute;
+                bottom: 14px;
+                left: 18px;
+                font-size: 1.2rem;
+              "
+              >💜</span
+            >
+            <span
+              style="
+                position: absolute;
+                bottom: 14px;
+                right: 18px;
+                font-size: 1.2rem;
+              "
+              >☀️</span
+            >
+
+            <!-- Glowing Crescent Moon & Butterfly Wax Seal -->
+            <div class="wax-seal">
+              <svg width="48" height="48" viewBox="0 0 64 64" fill="none">
+                <!-- Crescent Moon -->
+                <path
+                  d="M40 12C27 14 18 25 20 38C22 49 32 56 43 54C33 52 27 43 28 32C29 22 34 15 40 12Z"
+                  fill="#fde68a"
+                  opacity="0.95"
+                />
+                <!-- Delicate Butterfly -->
+                <path
+                  d="M38 30C33 21 23 19 23 27C23 32 31 33 38 30Z"
+                  fill="#ffffff"
+                  opacity="0.92"
+                />
+                <path
+                  d="M38 30C43 21 53 19 53 27C53 32 45 33 38 30Z"
+                  fill="#ffffff"
+                  opacity="0.92"
+                />
+                <path
+                  d="M38 30C32 33 26 39 29 43C32 46 37 38 38 30Z"
+                  fill="#e9d8fd"
+                  opacity="0.88"
+                />
+                <path
+                  d="M38 30C44 33 50 39 47 43C44 46 39 38 38 30Z"
+                  fill="#e9d8fd"
+                  opacity="0.88"
+                />
+              </svg>
+            </div>
+
+            <p
+              style="
+                position: relative;
+                z-index: 10;
+                margin: 18px 0 4px;
+                font-weight: 700;
+                font-size: 1rem;
+                color: #ffffff;
+              "
+            >
+              For Baby Abe's Birthday • Tap to Open 💌
+            </p>
+            <span
+              style="
+                position: relative;
+                z-index: 10;
+                font-size: 0.78rem;
+                color: #fef6e4;
+              "
+            >
+              (Plays "Daylight" &amp; reveals your poem &amp; birthday letter
+              ✨)
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+         STAGE 2: INTERACTIVE CHIBI FERN, KEEPSAKE POEM, BIRTHDAY LETTER & POLAROIDS
+         ====================================================================== -->
+      <section id="letter-stage" class="letter-stage hidden">
+        <!-- 1. INTERACTIVE CHIBI FERN COMPANION -->
+        <div class="glass-card fern-card fade-in-up">
+          <div
+            id="fern-avatar-box"
+            class="fern-avatar-wrap"
+            onclick="fernSpeak()"
+            title="Tap Fern to cycle expressions!"
+          >
+            <div class="fern-frame">
+              <svg
+                viewBox="0 0 160 180"
+                width="100%"
+                height="100%"
+                style="overflow: visible"
+              >
+                <!-- Lavender & Daylight Aura -->
+                <circle cx="80" cy="86" r="56" fill="#fde68a" opacity="0.16" />
+
+                <!-- Long Flowing Purple Hair -->
+                <path
+                  d="M40 60 C27 95, 25 142, 34 170 C54 176, 106 176, 126 170 C135 142, 133 95, 120 60 Z"
+                  fill="#6b4294"
+                />
+                <path
+                  d="M45 64 C34 98, 33 140, 40 166 C57 171, 103 171, 120 166 C127 140, 126 98, 115 64 Z"
+                  fill="#8254b0"
+                />
+
+                <!-- Cozy Mage Coat & White Collar -->
+                <path
+                  d="M55 108 L42 164 L118 164 L105 108 Z"
+                  fill="#1e182e"
+                  stroke="#e9d8fd"
+                  stroke-width="1.5"
+                />
+                <path d="M71 108 L65 164 L95 164 L89 108 Z" fill="#ffffff" />
+                <path
+                  d="M63 106 L80 121 L97 106 L91 101 L80 111 L69 101 Z"
+                  fill="#ffffff"
+                  stroke="#e9d8fd"
+                  stroke-width="1"
+                />
+                <polygon
+                  points="80,115 71,124 75,127 80,120 85,127 89,124"
+                  fill="#9333ea"
+                />
+
+                <!-- Neck & Chibi Face -->
+                <rect
+                  x="74"
+                  y="95"
+                  width="12"
+                  height="12"
+                  rx="5"
+                  fill="#ffe4d6"
+                />
+                <path
+                  d="M49 66 C49 42, 111 42, 111 66 C111 92, 97 104, 80 104 C63 104, 49 92, 49 66 Z"
+                  fill="#ffedd5"
+                />
+
+                <!-- EXPRESSION 1: SWEET GENTLE SMILE -->
+                <g id="fern-expr-smile">
+                  <ellipse
+                    cx="61"
+                    cy="83"
+                    rx="6"
+                    ry="3.5"
+                    fill="#f472b6"
+                    opacity="0.52"
+                  />
+                  <ellipse
+                    cx="99"
+                    cy="83"
+                    rx="6"
+                    ry="3.5"
+                    fill="#f472b6"
+                    opacity="0.52"
+                  />
+                  <ellipse cx="66" cy="75" rx="5" ry="6" fill="#4c1d95" />
+                  <circle cx="64.5" cy="72.5" r="2" fill="#ffffff" />
+                  <circle cx="67.5" cy="77" r="1" fill="#e9d8fd" />
+                  <ellipse cx="94" cy="75" rx="5" ry="6" fill="#4c1d95" />
+                  <circle cx="92.5" cy="72.5" r="2" fill="#ffffff" />
+                  <circle cx="95.5" cy="77" r="1" fill="#e9d8fd" />
+                  <path
+                    d="M59 70 Q66 67 73 70"
+                    stroke="#2e1065"
+                    stroke-width="2.2"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M87 70 Q94 67 101 70"
+                    stroke="#2e1065"
+                    stroke-width="2.2"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M75 88 Q80 93 85 88"
+                    stroke="#be185d"
+                    stroke-width="2"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                </g>
+
+                <!-- EXPRESSION 2: BLUSHING HAPPY EYES -->
+                <g id="fern-expr-blush" class="hidden">
+                  <ellipse
+                    cx="60"
+                    cy="83"
+                    rx="7.5"
+                    ry="4"
+                    fill="#fb7185"
+                    opacity="0.68"
+                  />
+                  <ellipse
+                    cx="100"
+                    cy="83"
+                    rx="7.5"
+                    ry="4"
+                    fill="#fb7185"
+                    opacity="0.68"
+                  />
+                  <line
+                    x1="57"
+                    y1="81"
+                    x2="55"
+                    y2="85"
+                    stroke="#e11d48"
+                    stroke-width="1.3"
+                  />
+                  <line
+                    x1="61"
+                    y1="81"
+                    x2="59"
+                    y2="85"
+                    stroke="#e11d48"
+                    stroke-width="1.3"
+                  />
+                  <line
+                    x1="99"
+                    y1="81"
+                    x2="97"
+                    y2="85"
+                    stroke="#e11d48"
+                    stroke-width="1.3"
+                  />
+                  <line
+                    x1="103"
+                    y1="81"
+                    x2="101"
+                    y2="85"
+                    stroke="#e11d48"
+                    stroke-width="1.3"
+                  />
+                  <path
+                    d="M60 76 Q66 69 72 76"
+                    stroke="#3b0764"
+                    stroke-width="2.5"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M88 76 Q94 69 100 76"
+                    stroke="#3b0764"
+                    stroke-width="2.5"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                  <path d="M75 86 Q80 94 85 86 Z" fill="#f43f5e" />
+                  <text x="106" y="60" font-size="13">💜</text>
+                </g>
+
+                <!-- EXPRESSION 3: ICONIC PUFFED-CHEEK POUT -->
+                <g id="fern-expr-pout" class="hidden">
+                  <circle
+                    cx="58"
+                    cy="84"
+                    r="7.5"
+                    fill="#fda4af"
+                    opacity="0.7"
+                  />
+                  <circle
+                    cx="102"
+                    cy="84"
+                    r="7.5"
+                    fill="#fda4af"
+                    opacity="0.7"
+                  />
+                  <ellipse cx="66" cy="76" rx="5" ry="4.5" fill="#4c1d95" />
+                  <circle cx="64.5" cy="74.5" r="1.6" fill="#ffffff" />
+                  <ellipse cx="94" cy="76" rx="5" ry="4.5" fill="#4c1d95" />
+                  <circle cx="92.5" cy="74.5" r="1.6" fill="#ffffff" />
+                  <path
+                    d="M60 69 L72 72"
+                    stroke="#2e1065"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M100 69 L88 72"
+                    stroke="#2e1065"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M76 89 Q80 86 84 89"
+                    stroke="#be185d"
+                    stroke-width="2.2"
+                    fill="none"
+                    stroke-linecap="round"
+                  />
+                  <text x="108" y="64" font-size="12" fill="#fde68a">💢</text>
+                </g>
+
+                <!-- Front Bangs & Side Locks -->
+                <path
+                  d="M48 66 C48 39, 112 39, 112 66 C105 55, 97 53, 90 65 C85 54, 75 54, 70 65 C63 53, 55 55, 48 66 Z"
+                  fill="#9364c2"
+                />
+                <path
+                  d="M50 62 C45 86, 46 114, 51 130 C56 114, 56 87, 55 66 Z"
+                  fill="#9364c2"
+                />
+                <path
+                  d="M110 62 C115 86, 114 114, 109 130 C104 114, 104 87, 105 66 Z"
+                  fill="#9364c2"
+                />
+
+                <!-- Butterfly Hair Clip -->
+                <g transform="translate(99, 53) rotate(16)">
+                  <ellipse
+                    cx="-4.5"
+                    cy="0"
+                    rx="5"
+                    ry="3.2"
+                    fill="#f5f0ff"
+                    stroke="#6b21a8"
+                    stroke-width="1.1"
+                  />
+                  <ellipse
+                    cx="4.5"
+                    cy="0"
+                    rx="5"
+                    ry="3.2"
+                    fill="#f5f0ff"
+                    stroke="#6b21a8"
+                    stroke-width="1.1"
+                  />
+                  <circle cx="0" cy="0" r="2.2" fill="#fde68a" />
+                </g>
+
+                <!-- Magic Staff -->
+                <line
+                  x1="134"
+                  y1="25"
+                  x2="125"
+                  y2="173"
+                  stroke="#78350f"
+                  stroke-width="4.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M123 27 C123 13, 146 13, 144 29 C141 21, 128 20, 123 27 Z"
+                  fill="#fbbf24"
+                />
+                <circle
+                  cx="134"
+                  cy="24"
+                  r="7.5"
+                  fill="#d8b4fe"
+                  stroke="#fef08a"
+                  stroke-width="1.6"
+                />
+                <circle cx="131.5" cy="21.5" r="2.2" fill="#ffffff" />
+
+                <!-- Hands -->
+                <circle cx="128" cy="122" r="5.2" fill="#ffedd5" />
+                <circle cx="106" cy="126" r="5.2" fill="#ffedd5" />
+              </svg>
+            </div>
+            <span class="fern-tag">Tap Fern! 💜</span>
+          </div>
+
+          <div style="flex: 1; text-align: center">
+            <div
+              style="
+                display: inline-block;
+                background: rgba(253, 230, 138, 0.16);
+                border: 1px solid rgba(253, 230, 138, 0.38);
+                color: #fde68a;
+                font-size: 0.74rem;
+                font-weight: 700;
+                padding: 4px 14px;
+                border-radius: 9999px;
+                margin-bottom: 10px;
+                letter-spacing: 0.06em;
+                text-transform: uppercase;
+              "
+            >
+              🎂 Dec 31 Birthday Messenger • Fern
+            </div>
+
+            <div id="fern-dialogue" class="fern-bubble">
+              "Happy birthday, Baby Abe... I brought lavender magic for your
+              special day. ✨"
+            </div>
+
+            <div
+              style="
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+                margin-top: 14px;
+              "
+            >
+              <button class="btn-primary" onclick="fernSpeak()">
+                <span>💬</span>
+                <span>Poke Fern's Cheek</span>
+              </button>
+              <button class="btn-secondary" onclick="castLavenderSparkles()">
+                <span>✨</span>
+                <span>Cast Lavender Haze</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. KEEPSAKE POEM CARD ("Poem from ur baby orens") -->
+        <section
+          class="keepsake-poem-card fade-in-up"
+          aria-label="Poem from ur baby orens"
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 6px;
+            "
+          >
+            <span
+              style="
+                font-size: 0.72rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.16em;
+                color: rgba(26, 8, 48, 0.75);
+              "
+            >
+              💜 Keepsake Birthday Verse
+            </span>
+            <span style="font-size: 1.15rem">🦋✨</span>
+          </div>
+
+          <h2 id="keepsake-poem-heading" class="keepsake-poem-title">
+            Poem from ur baby orens
+          </h2>
+
+          <div id="keepsake-poem-body"></div>
+
+          <div class="keepsake-poem-signoff">
+            <div id="keepsake-signoff-line1">
+              written with sincerity, fully yours.
+            </div>
+            <div id="keepsake-signoff-line2">Prince Lorenz M.</div>
+          </div>
+        </section>
+
+        <!-- 3. HEARTFELT BIRTHDAY LETTER PARCHMENT CARD -->
+        <article class="poem-parchment fade-in-up">
+          <div class="lyric-ribbon">
+            “I don't wanna look at anything else now that I saw you… it’s
+            golden, like daylight.” ✨
+          </div>
+
+          <div class="poem-header">
+            <div>
+              <span
+                style="
+                  font-size: 0.75rem;
+                  font-weight: 700;
+                  text-transform: uppercase;
+                  letter-spacing: 0.16em;
+                  color: #b45309;
+                "
+              >
+                December 31st • Birthday Letter
+              </span>
+              <h2
+                class="font-poem"
+                style="
+                  margin: 4px 0 0;
+                  font-size: clamp(1.7rem, 4vw, 2.35rem);
+                  color: #2e1065;
+                "
+              >
+                For
+                <span
+                  id="letter-her-name"
+                  style="
+                    color: #7c3aed;
+                    text-decoration: underline wavy #f59e0b;
+                  "
+                  >Baby Abe</span
+                >, My Pretty So Much Girlfriend ✨
+              </h2>
+            </div>
+
+            <div style="display: flex; gap: 8px">
+              <button
+                id="skip-poem-btn"
+                onclick="revealAllParagraphs()"
+                style="
+                  background: #f3e8ff;
+                  border: 1px solid #d8b4fe;
+                  color: #581c87;
+                  font-family: &quot;Quicksand&quot;, sans-serif;
+                  font-weight: 700;
+                  font-size: 0.75rem;
+                  padding: 6px 12px;
+                  border-radius: 9999px;
+                  cursor: pointer;
+                "
+              >
+                Show all ⏩
+              </button>
+              <button
+                onclick="replayLetter()"
+                style="
+                  background: #fef6e4;
+                  border: 1px solid #fcd34d;
+                  color: #92400e;
+                  font-family: &quot;Quicksand&quot;, sans-serif;
+                  font-weight: 700;
+                  font-size: 0.75rem;
+                  padding: 6px 12px;
+                  border-radius: 9999px;
+                  cursor: pointer;
+                "
+              >
+                Replay Letter 🪄
+              </button>
+            </div>
+          </div>
+
+          <!-- Paragraph-by-Paragraph Birthday Letter Container -->
+          <div id="letter-paragraphs-container" class="letter-paragraphs"></div>
+
+          <div class="poem-footer">
+            <div>
+              <p
+                class="font-poem"
+                style="
+                  margin: 0;
+                  font-style: italic;
+                  font-size: 1.15rem;
+                  color: #6b21a8;
+                "
+              >
+                Written with sincerity, fully yours,
+              </p>
+              <p
+                id="letter-my-name"
+                class="font-handwriting"
+                style="
+                  margin: 4px 0 0;
+                  font-size: 2.1rem;
+                  font-weight: 700;
+                  color: #7c3aed;
+                "
+              >
+                ur baby orens (Prince Lorenz M.) 💜
+              </p>
+            </div>
+            <div
+              style="
+                background: #fef6e4;
+                border: 1px solid #fcd34d;
+                color: #78350f;
+                font-size: 0.78rem;
+                font-weight: 700;
+                padding: 7px 14px;
+                border-radius: 9999px;
+              "
+            >
+              🎂 <span id="letter-date">December 31 • Baby Abe's Birthday</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. INTERACTIVE POLAROID SCRAPBOOK (4 PHOTOS) -->
+        <section class="glass-card" style="padding: 26px 22px">
+          <div style="text-align: center">
+            <span
+              style="
+                font-size: 0.75rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.18em;
+                color: #fde68a;
+              "
+            >
+              Memory Crystal Scrapbook
+            </span>
+            <h3
+              class="font-poem"
+              style="margin: 6px 0 4px; font-size: 1.85rem; color: #ffffff"
+            >
+              Snapshots of My Pretty So Much Girlfriend 📸
+            </h3>
+            <p style="margin: 0; font-size: 0.85rem; color: #e9d8fd">
+              Tap any Polaroid to view it up close!
+            </p>
+          </div>
+
+          <div id="polaroid-grid" class="polaroid-grid"></div>
+        </section>
+
+        <!-- 5. DECEMBER 31ST BIRTHDAY CANDLE WISH -->
+        <section
+          class="glass-card"
+          style="padding: 28px 22px; text-align: center"
+        >
+          <span
+            style="
+              font-size: 0.75rem;
+              font-weight: 700;
+              text-transform: uppercase;
+              letter-spacing: 0.18em;
+              color: #fde68a;
+            "
+          >
+            Dec 31 Birthday Wish Ritual
+          </span>
+          <h3
+            id="candle-title"
+            class="font-poem"
+            style="margin: 8px 0 6px; font-size: 1.85rem; color: #ffffff"
+          >
+            Make a Birthday Wish, Baby Abe! 🕯️✨
+          </h3>
+          <p
+            id="candle-subtext"
+            style="
+              margin: 0 auto 14px;
+              max-width: 440px;
+              font-size: 0.88rem;
+              color: #e9d8fd;
+              line-height: 1.5;
+            "
+          >
+            Close your eyes, make your birthday wish for December 31st, and blow
+            out your glowing Daylight candle!
+          </p>
+
+          <!-- Cute Lavender & Gold Birthday Cupcake -->
+          <div
+            onclick="blowBirthdayCandle()"
+            style="display: inline-block; cursor: pointer; padding: 6px 0"
+            title="Tap to blow out candle"
+          >
+            <svg
+              width="130"
+              height="145"
+              viewBox="0 0 120 140"
+              style="overflow: visible"
+            >
+              <circle
+                id="flame-aura"
+                cx="60"
+                cy="30"
+                r="24"
+                fill="#fde68a"
+                opacity="0.34"
+              />
+              <g id="candle-flame-group" class="candle-flame">
+                <path
+                  d="M60 10 C50 24, 52 38, 60 40 C68 38, 70 24, 60 10 Z"
+                  fill="#f59e0b"
+                />
+                <path
+                  d="M60 18 C55 26, 56 35, 60 37 C64 35, 65 26, 60 18 Z"
+                  fill="#fef9c3"
+                />
+              </g>
+              <g id="candle-smoke" class="hidden">
+                <path
+                  d="M60 36 Q53 26 62 18 Q69 10 58 2"
+                  stroke="#f5f0ff"
+                  stroke-width="2.5"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M65 34 Q72 25 64 16"
+                  stroke="#fde68a"
+                  stroke-width="1.8"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+              </g>
+              <rect
+                x="54"
+                y="42"
+                width="12"
+                height="32"
+                rx="4"
+                fill="#faf5ff"
+                stroke="#9333ea"
+                stroke-width="1.5"
+              />
+              <line
+                x1="54"
+                y1="50"
+                x2="66"
+                y2="54"
+                stroke="#f59e0b"
+                stroke-width="2.5"
+              />
+              <line
+                x1="54"
+                y1="60"
+                x2="66"
+                y2="64"
+                stroke="#9333ea"
+                stroke-width="2.5"
+              />
+              <path
+                d="M30 84 C26 70, 44 64, 60 66 C76 64, 94 70, 90 84 C94 92, 26 92, 30 84 Z"
+                fill="#e9d8fd"
+              />
+              <path
+                d="M36 74 C42 62, 78 62, 84 74"
+                stroke="#c084fc"
+                stroke-width="2"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <circle cx="48" cy="76" r="2.2" fill="#fbbf24" />
+              <circle cx="62" cy="73" r="2.2" fill="#f472b6" />
+              <circle cx="74" cy="77" r="2.2" fill="#fde68a" />
+              <polygon points="34,88 86,88 78,124 42,124" fill="#7c3aed" />
+              <line
+                x1="48"
+                y1="88"
+                x2="51"
+                y2="124"
+                stroke="#fde68a"
+                stroke-width="1.8"
+              />
+              <line
+                x1="60"
+                y1="88"
+                x2="60"
+                y2="124"
+                stroke="#fde68a"
+                stroke-width="1.8"
+              />
+              <line
+                x1="72"
+                y1="88"
+                x2="69"
+                y2="124"
+                stroke="#fde68a"
+                stroke-width="1.8"
+              />
+            </svg>
+          </div>
+
+          <div>
+            <button
+              id="candle-btn"
+              class="btn-primary"
+              onclick="blowBirthdayCandle()"
+            >
+              Make a Wish &amp; Blow Out Candle 🌬️✨
+            </button>
+          </div>
+
+          <div id="secret-wish-box" class="secret-wish-card hidden fade-in-up">
+            <span
+              style="
+                font-size: 0.72rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.16em;
+                color: #fde68a;
+              "
+            >
+              ✨ Secret Birthday Note Unlocked ✨
+            </span>
+            <p
+              id="secret-wish-text"
+              class="font-poem"
+              style="
+                margin: 8px 0 0;
+                font-style: italic;
+                font-size: 1.25rem;
+                color: #f5f0ff;
+              "
+            ></p>
+          </div>
+        </section>
+
+        <!-- 6. GIRLFRIEND BIRTHDAY CELEBRATION & AFFIRMATION CARD -->
+        <section
+          class="glass-card"
+          style="padding: 30px 22px; text-align: center"
+        >
+          <div class="era-badge" style="margin-bottom: 12px">
+            <span>💜</span>
+            <span>DECEMBER 31ST • MY PRETTY SO MUCH GIRLFRIEND</span>
+          </div>
+
+          <h3
+            id="question-title"
+            class="font-poem"
+            style="
+              margin: 0 auto 10px;
+              max-width: 560px;
+              font-size: clamp(1.55rem, 3.8vw, 2.05rem);
+              color: #ffffff;
+              line-height: 1.28;
+            "
+          >
+            Happy Birthday, My Baby Abe 💜 — Forever your baby orens
+          </h3>
+
+          <p
+            id="question-subtext"
+            style="
+              margin: 0 auto 20px;
+              max-width: 460px;
+              font-size: 0.9rem;
+              color: #e9d8fd;
+            "
+          >
+            (Tap below to send a shower of lavender hearts &amp; golden daylight
+            back to ur baby orens ✨)
+          </p>
+
+          <div
+            id="answer-buttons"
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              justify-content: center;
+              gap: 14px;
+              min-height: 54px;
+            "
+          >
+            <button
+              class="btn-primary"
+              style="font-size: 0.98rem; padding: 12px 28px"
+              onclick="celebrateBirthdayLove()"
+            >
+              I love you too, baby orens 💜
+            </button>
+            <button
+              id="fern-cheer-btn"
+              class="btn-secondary"
+              onclick="handleFernCheerClick()"
+            >
+              Make Fern Blush 🥺✨
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Polaroid Lightbox Modal -->
+    <div
+      id="lightbox-modal"
+      class="lightbox-overlay hidden"
+      onclick="closeLightbox()"
+    >
+      <div class="lightbox-box" onclick="event.stopPropagation()">
+        <img id="lightbox-img" src="" alt="Polaroid memory" />
+        <p
+          id="lightbox-caption"
+          class="font-handwriting"
+          style="
+            margin: 12px 0 2px;
+            font-size: 1.85rem;
+            font-weight: 700;
+            color: #3b1c63;
+          "
+        ></p>
+        <p
+          id="lightbox-date"
+          style="
+            margin: 0 0 14px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #b45309;
+          "
+        ></p>
+        <button class="btn-primary" onclick="closeLightbox()">Close ✨</button>
+      </div>
+    </div>
+
+    <!-- Floating Toast Pill -->
+    <div id="toast-pill" class="toast-pill">✨ Magic cast!</div>
+
+    <script>
+      /* ==========================================================================
+       === VS CODE CUSTOMIZATION CONFIG (EDIT YOUR PERSONAL DETAILS HERE!) ===
+       ==========================================================================
+       1. passcode & lockHint: Set the secret passcode (default: "1231" for Dec 31).
+       2. herName & myName: Already personalized for Baby Abe & Baby Orens!
+       3. musicFile:
+          - Leave as "" to use the built-in dreamy "Daylight"-inspired music box!
+          - OR put an MP3 file in your folder named "daylight.mp3" and change
+            this to: musicFile: "./daylight.mp3",
+       4. keepsakePoem: Your exact "Poem from ur baby orens" card.
+       5. letterParagraphs: Your exact heartfelt birthday message for Baby Abe.
+       6. photos: Put 4 of her photos in your folder (pic1.jpg, pic2.jpg,
+          pic3.jpg, pic4.jpg) and replace each `src` below with "./pic1.jpg", etc.
+       ========================================================================== */
+      const LETTER_CONFIG = {
+        passcode: "1231",
+        lockHint:
+          "Hint: Your special birthday date (MMDD) • Enter passcode to unlock ✨",
+        rememberUnlockInSession: true,
+
+        herName: "Baby Abe",
+        myName: "ur baby orens (Prince Lorenz M.) 💜",
+        dateLabel: "December 31 • Baby Abe's Birthday",
+
+        // Leave "" for built-in "Daylight" music box, or set to "./daylight.mp3":
+        musicFile: "",
+
+        // Dedicated "Poem from ur baby orens" Keepsake Card:
+        keepsakePoem: {
+          title: "Poem from ur baby orens",
+          stanzas: [
+            [
+              "im not good with rhymes",
+              "and im worse at hiding how i feel.",
+              "i don’t need weeks to write about your eyes",
+              "i just look at them too long and smile.",
+            ],
+            [
+              "u said ur affection is mediocre,",
+              "that opening up leaves ur scars on display.",
+              "but baby, u never have to hide from me",
+              "im not here to judge u, im here to stay.",
+            ],
+            [
+              "u call it a writer's predicament,",
+              "keeping the truth until its told",
+              "so here's mine, simple and unpolished:",
+              "i choose you, everyday, to hold.",
+            ],
+          ],
+          signoffLine1: "written with sincerity, fully yours.",
+          signoffLine2: "Prince Lorenz M.",
+        },
+
+        // Heartfelt Birthday Letter Paragraphs (Verbatim):
+        letterParagraphs: [
+          "happy birthday, my baby abe.",
+          "my pretty so much baby, \ni wish you could see yourself through my eyes, even for a moment.\nmaybe then you would understand why i admire you, and love you for being you.",
+          "i don't think you realize how much my life changed since you became a part of it.\nsomehow even when you're just being yourself around me, hearing your laugh, making you smile, \nlistening to you yapping, and the way i love staring at those beautiful eyes of yours. \nall of that made me realize that i really do adore you.",
+          "i wonder if you remember that day we spent together my first duty sa job fair sa civic. it probably didn't mean much to you at the time, but for me that was an unforgettable moment, it was my first long interaction with you. i really liked how u interacted with me first, inampon mo aq sa mio. i did'nt know anyone at all that time, except u because u did do my dtr's & ar's, and also i already got to know you a bit because i stalked your facebook ;).",
+          "i don't think i say thank you enough for all the little things you do for me. especially the ones you probably think are mediocre affection, like when you're showing your care through small gestures. to me what u do for me means a lot, baby u said what i make u feel is intangible. to me what you make u feel is so real. i feel it every time you're around, and even in the quiet moments when my mind still goes straight to you.",
+          "you wrote about not liking to be honest because it feels like leaving your scars out for people to see. an i just want you to know that with me, you never have to hide any of it. not the heavy parts, not the words you erase before saying them out loud, and not the sides of you that you think aren't enough. i don't just love the easy parts of you abe, i love all of you.",
+          "i love the way u squint at ur phone when you're making captions, and how u sometimes forget where u put ur phone but somehow remembers the smallest things, and details. i love the way u look at me when you're doing your makeup in front of me, and when i keep staring at your face and you tell me \"what/ano to\" its because i love staring at u baby, i love admiring the shape of your eyes, the curve of your smiles, and what can i say is how lucky i am to stare at my pretty so much girlfriend. napabilang na gidman sa mga swerteng kumag",
+          "maybe im not as good with words as you are, and maybe i can't put things together in a well-written rhymes like u do. honestly, i can't write a straight line about u either without smiling at my screen. from the first day sa civic sang gin ampon mo aq sa mio, up to now, you've quietly become the best part of my days.",
+          "sometimes i love you more than i know how to hold, and it scares me, but i don't want to hold back with you. before u baby, i didn't realize how guarded i was. u made me softer without even trying, and now i don't want to go back to who i was before u baby.",
+          "if you ever catch urself wondering if you're enough or if i am sure about u, here's my honest truth: i choose u. on the good days, on the quiet days, and on the days when your head feels overloaded and u dont know what to say. thank you for letting me in. im proud of who you are, and i'm excited to keep watching who you're becoming",
+          "happy birthday again, my baby abe. i'm so grateful its u.",
+        ],
+
+        // 4 Polaroid Photos (Replace `src` with "./pic1.jpg", "./pic2.jpg", etc. in VS Code):
+        photos: [
+          {
+            src: "./pic1.jpg",
+            caption: "My pretty so much baby ✨",
+            date: "Favorite Smile",
+            tilt: "-2.3deg",
+          },
+          {
+            src: "./pic2.jpg",
+            caption: "Happy Birthday, Baby Abe 🎂",
+            date: "December 31",
+            tilt: "2.2deg",
+          },
+          {
+            src: "./pic3.jpg",
+            caption: "Golden, like daylight 💛",
+            date: "Pretty So Much Girlfriend",
+            tilt: "-1.7deg",
+          },
+          {
+            src: "./pic4.jpg",
+            caption: "Always choosing you 💜",
+            date: "Fully Yours",
+            tilt: "2.1deg",
+          },
+        ],
+
+        // Secret birthday note revealed after she blows out the candle:
+        secretWishMessage:
+          "My birthday wish for you, Baby Abe: may you always feel how deeply loved, admired, and chosen you are every single day. Happy birthday, my pretty so much girlfriend! 💜✨",
+
+        // Sweet reply shown when she clicks "I love you too, baby orens 💜":
+        yesReplyMessage:
+          "I love you so much, my Baby Abe!! Happy Birthday again—forever grateful it's you! 🎂💛💜",
+
+        // Interactive Chibi Fern expressions & dialogue:
+        fernReactions: [
+          {
+            expr: "smile",
+            text: '"Happy birthday, Baby Abe... I brought lavender magic for your special day. ✨"',
+          },
+          {
+            expr: "blush",
+            text: '"Your baby orens wrote a whole poem and letter just for you... he really adores you, you know. 💛"',
+          },
+          {
+            expr: "pout",
+            text: "\"Hmph. Whenever he stares at you and you ask 'what/ano to', it's just because he thinks you're pretty so much. (｡•̀ᴗ-)✧\"",
+          },
+          {
+            expr: "blush",
+            text: '"From that first day sa civic sang gin ampon mo siya sa MIO... my mana detection says he\'s completely yours. 💜"',
+          },
+        ],
+      };
+
+      /* ==========================================================================
+       INITIALIZATION & STATE
+       ========================================================================== */
+      const LOCK_STORAGE_KEY = "baby_abe_dec31_unlocked";
+      let currentFernIdx = 0;
+      let candleBlown = false;
+      let fernCheerCount = 0;
+      let letterTimers = [];
+
+      let audioCtx = null;
+      let isPlayingMusic = false;
+      let musicInterval = null;
+      let useCustomAudioFile = false;
+
+      window.onload = function () {
+        initLockScreen();
+        buildFriendshipBracelet();
+        applyConfigText();
+        buildKeepsakePoemDOM();
+        buildLetterDOM();
+        renderPolaroids();
+        setupAudioSource();
+        initMagicCanvas();
+      };
+
+      /* ==========================================================================
+       0. PASSCODE LOCK SCREEN LOGIC
+       ========================================================================== */
+      function initLockScreen() {
+        const hintEl = document.getElementById("lock-hint-text");
+        const inputEl = document.getElementById("lock-input");
+        if (hintEl && LETTER_CONFIG.lockHint) {
+          hintEl.textContent = LETTER_CONFIG.lockHint;
+        }
+
+        const alreadyUnlocked =
+          LETTER_CONFIG.rememberUnlockInSession &&
+          sessionStorage.getItem(LOCK_STORAGE_KEY) === "true";
+
+        if (alreadyUnlocked) {
+          unlockLetter(true);
+        } else if (inputEl) {
+          setTimeout(() => inputEl.focus(), 100);
+        }
+      }
+
+      function handleUnlockSubmit(event) {
+        event.preventDefault();
+        const inputEl = document.getElementById("lock-input");
+        const errorEl = document.getElementById("lock-error");
+        const cardEl = document.getElementById("lock-card");
+        const entered = (inputEl.value || "").trim().toLowerCase();
+        const expected = String(LETTER_CONFIG.passcode || "")
+          .trim()
+          .toLowerCase();
+
+        if (entered === expected) {
+          errorEl.textContent = "";
+          if (LETTER_CONFIG.rememberUnlockInSession) {
+            sessionStorage.setItem(LOCK_STORAGE_KEY, "true");
+          }
+          unlockLetter(false);
+        } else {
+          errorEl.textContent = "Oops, wrong passcode! Try Dec 31 (1231) 💜";
+          cardEl.classList.remove("lock-shake");
+          void cardEl.offsetWidth;
+          cardEl.classList.add("lock-shake");
+          inputEl.select();
+        }
+      }
+
+      function unlockLetter(silent = false) {
+        const lockScreen = document.getElementById("lock-screen");
+        const content = document.getElementById("protected-content");
+        const relockBtn = document.getElementById("relock-btn");
+
+        if (lockScreen) lockScreen.classList.add("is-unlocked");
+        if (content) content.classList.remove("letter-locked");
+        if (relockBtn) relockBtn.classList.remove("hidden");
+
+        if (!silent) {
+          playSparkleChime();
+          spawnBurstParticles(
+            window.innerWidth / 2,
+            window.innerHeight / 2,
+            48,
+          );
+          showToast("Unlocked for Baby Abe! 💜✨");
+        }
+      }
+
+      function lockLetter() {
+        const lockScreen = document.getElementById("lock-screen");
+        const content = document.getElementById("protected-content");
+        const relockBtn = document.getElementById("relock-btn");
+        const inputEl = document.getElementById("lock-input");
+        const errorEl = document.getElementById("lock-error");
+
+        sessionStorage.removeItem(LOCK_STORAGE_KEY);
+        if (content) content.classList.add("letter-locked");
+        if (lockScreen) lockScreen.classList.remove("is-unlocked");
+        if (relockBtn) relockBtn.classList.add("hidden");
+        if (errorEl) errorEl.textContent = "";
+        if (inputEl) {
+          inputEl.value = "";
+          setTimeout(() => inputEl.focus(), 100);
+        }
+        showToast("Locked 🔒");
+      }
+
+      function applyConfigText() {
+        document.getElementById("envelope-her-name").textContent =
+          LETTER_CONFIG.herName;
+        document.getElementById("letter-her-name").textContent =
+          LETTER_CONFIG.herName;
+        document.getElementById("letter-my-name").textContent =
+          LETTER_CONFIG.myName;
+        document.getElementById("letter-date").textContent =
+          LETTER_CONFIG.dateLabel;
+        document.getElementById("secret-wish-text").textContent =
+          LETTER_CONFIG.secretWishMessage;
+      }
+
+      /* ==========================================================================
+       1. FRIENDSHIP BRACELET BANNER (L-A-V-E-N-D-E-R • 1-2/3-1 • D-A-Y-L-I-G-H-T)
+       ========================================================================== */
+      function buildFriendshipBracelet() {
+        const container = document.getElementById("friendship-bracelet");
+        const beads = [
+          { char: "L", style: "bead-lavender" },
+          { char: "A", style: "bead-pearl" },
+          { char: "V", style: "bead-lavender" },
+          { char: "E", style: "bead-pearl" },
+          { char: "N", style: "bead-lavender" },
+          { char: "D", style: "bead-pearl" },
+          { char: "E", style: "bead-lavender" },
+          { char: "R", style: "bead-pearl" },
+          { char: "💜", style: "bead-gold" },
+          { char: "1", style: "bead-pearl" },
+          { char: "2", style: "bead-pearl" },
+          { char: "/", style: "bead-lavender" },
+          { char: "3", style: "bead-pearl" },
+          { char: "1", style: "bead-pearl" },
+          { char: "☀️", style: "bead-gold" },
+          { char: "D", style: "bead-pearl" },
+          { char: "A", style: "bead-gold" },
+          { char: "Y", style: "bead-pearl" },
+          { char: "L", style: "bead-gold" },
+          { char: "I", style: "bead-pearl" },
+          { char: "G", style: "bead-gold" },
+          { char: "H", style: "bead-pearl" },
+          { char: "T", style: "bead-gold" },
+        ];
+
+        container.innerHTML = "";
+        beads.forEach((b) => {
+          const el = document.createElement("span");
+          el.className = `bead ${b.style}`;
+          el.textContent = b.char;
+          el.onclick = () => {
+            playSparkleChime();
+            spawnBurstParticles(window.innerWidth / 2, 70, 14);
+          };
+          container.appendChild(el);
+        });
+      }
+
+      /* ==========================================================================
+       2. KEEPSAKE POEM CARD ("Poem from ur baby orens") & BIRTHDAY LETTER REVEAL
+       ========================================================================== */
+      function buildKeepsakePoemDOM() {
+        const heading = document.getElementById("keepsake-poem-heading");
+        const body = document.getElementById("keepsake-poem-body");
+        const sign1 = document.getElementById("keepsake-signoff-line1");
+        const sign2 = document.getElementById("keepsake-signoff-line2");
+
+        heading.textContent = LETTER_CONFIG.keepsakePoem.title;
+        sign1.textContent = LETTER_CONFIG.keepsakePoem.signoffLine1;
+        sign2.textContent = LETTER_CONFIG.keepsakePoem.signoffLine2;
+        body.innerHTML = "";
+
+        LETTER_CONFIG.keepsakePoem.stanzas.forEach((stanzaLines) => {
+          const stanzaDiv = document.createElement("div");
+          stanzaDiv.className = "keepsake-poem-stanza";
+
+          stanzaLines.forEach((lineText) => {
+            const p = document.createElement("p");
+            p.className = "keepsake-poem-line";
+            p.textContent = lineText;
+            stanzaDiv.appendChild(p);
+          });
+
+          body.appendChild(stanzaDiv);
+        });
+      }
+
+      function buildLetterDOM() {
+        const container = document.getElementById(
+          "letter-paragraphs-container",
+        );
+        container.innerHTML = "";
+
+        LETTER_CONFIG.letterParagraphs.forEach((paraText, pIdx) => {
+          const block = document.createElement("div");
+          block.className = "stanza-block";
+          block.id = `letter-para-${pIdx}`;
+
+          const p = document.createElement("p");
+          p.className =
+            "letter-paragraph-text" + (pIdx === 0 ? " greeting-highlight" : "");
+          p.style.whiteSpace = "pre-line";
+          p.textContent = paraText;
+
+          block.appendChild(p);
+          container.appendChild(block);
+        });
+      }
+
+      function startLetterReveal() {
+        clearLetterTimers();
+        document.getElementById("skip-poem-btn").classList.remove("hidden");
+
+        LETTER_CONFIG.letterParagraphs.forEach((_, idx) => {
+          const el = document.getElementById(`letter-para-${idx}`);
+          el.classList.remove("visible");
+
+          const t = setTimeout(
+            () => {
+              el.classList.add("visible");
+              if (idx === LETTER_CONFIG.letterParagraphs.length - 1) {
+                document
+                  .getElementById("skip-poem-btn")
+                  .classList.add("hidden");
+              }
+            },
+            250 + idx * 650,
+          );
+
+          letterTimers.push(t);
+        });
+      }
+
+      function revealAllParagraphs() {
+        clearLetterTimers();
+        LETTER_CONFIG.letterParagraphs.forEach((_, idx) => {
+          document
+            .getElementById(`letter-para-${idx}`)
+            .classList.add("visible");
+        });
+        document.getElementById("skip-poem-btn").classList.add("hidden");
+      }
+
+      function replayLetter() {
+        playSparkleChime();
+        startLetterReveal();
+      }
+
+      function clearLetterTimers() {
+        letterTimers.forEach((t) => clearTimeout(t));
+        letterTimers = [];
+      }
+
+      /* ==========================================================================
+       3. POLAROID SCRAPBOOK & LIGHTBOX
+       ========================================================================== */
+      function renderPolaroids() {
+        const grid = document.getElementById("polaroid-grid");
+        grid.innerHTML = "";
+
+        LETTER_CONFIG.photos.forEach((photo, idx) => {
+          const card = document.createElement("div");
+          card.className = "polaroid-card";
+          card.style.transform = `rotate(${photo.tilt})`;
+          card.onclick = () =>
+            openLightbox(photo.src, photo.caption, photo.date);
+
+          card.innerHTML = `
+          <div class="washi-tape"></div>
+          <div class="polaroid-photo-box">
+            <img
+              src="${photo.src}"
+              alt="Memory ${idx + 1}"
+              onerror="this.src='https://placehold.co/400x420/7c3aed/fde68a?text=Photo+${idx + 1}+%E2%9C%A8'"
+            />
+          </div>
+          <div style="margin-top: 10px; text-align: center;">
+            <p class="font-handwriting" style="margin: 0; font-size: 1.42rem; font-weight: 700; color: #3b1c63; line-height: 1.15;">
+              ${photo.caption}
+            </p>
+            <span style="display: block; margin-top: 3px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #b45309;">
+              ${photo.date || ""}
+            </span>
+          </div>
+        `;
+          grid.appendChild(card);
+        });
+      }
+
+      function openLightbox(src, caption, dateText) {
+        document.getElementById("lightbox-img").src = src;
+        document.getElementById("lightbox-caption").textContent = caption;
+        document.getElementById("lightbox-date").textContent = dateText || "";
+        document.getElementById("lightbox-modal").classList.remove("hidden");
+      }
+
+      function closeLightbox() {
+        document.getElementById("lightbox-modal").classList.add("hidden");
+      }
+
+      /* ==========================================================================
+       4. ENVELOPE OPENING & CHIBI FERN INTERACTIONS
+       ========================================================================== */
+      function openEnvelope() {
+        const env = document.getElementById("envelope-card");
+        if (env.classList.contains("envelope-open")) return;
+
+        env.classList.add("envelope-open");
+        playSparkleChime();
+        spawnBurstParticles(window.innerWidth / 2, window.innerHeight / 2, 60);
+
+        if (!isPlayingMusic) {
+          toggleMusicBox(true);
+        }
+
+        setTimeout(() => {
+          document.getElementById("envelope-stage").classList.add("hidden");
+          document.getElementById("letter-stage").classList.remove("hidden");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          startLetterReveal();
+          showToast("Happy Birthday, My Baby Abe! 💜✨");
+        }, 750);
+      }
+
+      function setFernExpression(exprName) {
+        ["smile", "blush", "pout"].forEach((name) => {
+          const g = document.getElementById(`fern-expr-${name}`);
+          if (g) g.classList.toggle("hidden", name !== exprName);
+        });
+
+        const avatar = document.getElementById("fern-avatar-box");
+        avatar.classList.remove("fern-wiggle");
+        void avatar.offsetWidth;
+        avatar.classList.add("fern-wiggle");
+      }
+
+      function fernSpeak() {
+        currentFernIdx =
+          (currentFernIdx + 1) % LETTER_CONFIG.fernReactions.length;
+        const item = LETTER_CONFIG.fernReactions[currentFernIdx];
+        const bubble = document.getElementById("fern-dialogue");
+
+        bubble.style.opacity = "0";
+        setFernExpression(item.expr);
+        playSparkleChime();
+
+        setTimeout(() => {
+          bubble.textContent = item.text;
+          bubble.style.opacity = "1";
+        }, 160);
+      }
+
+      function castLavenderSparkles() {
+        playSparkleChime();
+        setFernExpression("blush");
+        spawnBurstParticles(
+          window.innerWidth * 0.28,
+          window.innerHeight * 0.35,
+          38,
+        );
+        spawnBurstParticles(
+          window.innerWidth * 0.72,
+          window.innerHeight * 0.35,
+          38,
+        );
+        showToast("✨ Lavender Haze & Daylight Magic Cast! 💜☀️");
+      }
+
+      /* ==========================================================================
+       5. DECEMBER 31ST BIRTHDAY CANDLE WISH RITUAL
+       ========================================================================== */
+      function blowBirthdayCandle() {
+        if (candleBlown) {
+          candleBlown = false;
+          document
+            .getElementById("candle-flame-group")
+            .classList.remove("hidden");
+          document.getElementById("flame-aura").classList.remove("hidden");
+          document.getElementById("candle-smoke").classList.add("hidden");
+          document.getElementById("candle-title").textContent =
+            "Make Another Birthday Wish! 🕯️✨";
+          document.getElementById("candle-btn").textContent =
+            "Make a Wish & Blow Out Candle 🌬️✨";
+          playSparkleChime();
+          return;
+        }
+
+        candleBlown = true;
+        document.getElementById("candle-flame-group").classList.add("hidden");
+        document.getElementById("flame-aura").classList.add("hidden");
+        document.getElementById("candle-smoke").classList.remove("hidden");
+        document.getElementById("secret-wish-box").classList.remove("hidden");
+
+        playSparkleChime();
+        spawnBurstParticles(
+          window.innerWidth / 2,
+          window.innerHeight * 0.55,
+          75,
+        );
+        setFernExpression("blush");
+
+        document.getElementById("candle-title").textContent =
+          "Birthday Wish Sent to the Stars! 🌠🎂";
+        document.getElementById("candle-subtext").textContent =
+          "May every wish you make on December 31st turn into golden daylight, Baby Abe!";
+        document.getElementById("candle-btn").textContent = "Relight Candle 🕯️";
+        showToast("🌠 Secret Birthday Note Unlocked! 💜");
+      }
+
+      /* ==========================================================================
+       6. GIRLFRIEND BIRTHDAY CELEBRATION & AFFIRMATION BUTTONS
+       ========================================================================== */
+      function handleFernCheerClick() {
+        fernCheerCount++;
+        setFernExpression(fernCheerCount % 2 === 1 ? "blush" : "pout");
+        playSparkleChime();
+        spawnBurstParticles(
+          window.innerWidth / 2,
+          window.innerHeight * 0.72,
+          42,
+        );
+
+        const btn = document.getElementById("fern-cheer-btn");
+        const replies = [
+          "Fern is blushing for Baby Abe! 💜✨",
+          "Hmph, ur baby orens is smiling at his screen again! (｡•̀ᴗ-)✧",
+          "Swerteng kumag officially confirmed! ☀️💜",
+        ];
+        btn.textContent =
+          replies[Math.min(fernCheerCount - 1, replies.length - 1)];
+        showToast('Fern: "Happy Birthday, Baby Abe!" 💜');
+      }
+
+      function celebrateBirthdayLove() {
+        playSparkleChime();
+        setFernExpression("blush");
+        spawnBurstParticles(
+          window.innerWidth / 2,
+          window.innerHeight * 0.72,
+          95,
+        );
+
+        document.getElementById("question-title").textContent =
+          LETTER_CONFIG.yesReplyMessage;
+        document.getElementById("question-subtext").textContent =
+          "Fern is celebrating with a happy dance for Baby Abe & Baby Orens! 💜✨";
+        document.getElementById("answer-buttons").innerHTML = `
+        <div style="background: rgba(253, 230, 138, 0.2); border: 1.5px solid rgba(253, 230, 138, 0.65); color: #fde68a; font-weight: 700; padding: 12px 24px; border-radius: 9999px; font-size: 0.95rem;">
+          🎂 Happy Birthday, Baby Abe! Forever Yours, Baby Orens 🦋💛
+        </div>
+      `;
+      }
+
+      /* ==========================================================================
+       7. TOAST HELPER
+       ========================================================================== */
+      let toastTimer = null;
+      function showToast(msg) {
+        const pill = document.getElementById("toast-pill");
+        pill.textContent = msg;
+        pill.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => pill.classList.remove("show"), 3000);
+      }
+
+      /* ==========================================================================
+       8. DUAL-MODE "DAYLIGHT" AUDIO PLAYER (MP3 OR BUILT-IN MUSIC BOX)
+       ========================================================================== */
+      function setupAudioSource() {
+        const audioEl = document.getElementById("custom-audio-player");
+        if (!audioEl) return;
+
+        const configuredFile =
+          (typeof LETTER_CONFIG !== "undefined" &&
+            LETTER_CONFIG.musicFile &&
+            LETTER_CONFIG.musicFile.trim()) ||
+          "./daylight.mp3";
+
+        useCustomAudioFile = true;
+        audioEl.preload = "metadata";
+        audioEl.loop = true;
+        audioEl.src = configuredFile;
+
+        audioEl.onerror = () => {
+          useCustomAudioFile = false;
+          console.warn("Could not load custom audio:", configuredFile);
+        };
+      }
+
+      function ensureAudioContext() {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+      }
+
+      function playPianoNote(freq, duration = 1.15, volume = 0.07) {
+        try {
+          ensureAudioContext();
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const shimmer = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          const shimmerGain = audioCtx.createGain();
+
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, now);
+
+          shimmer.type = "triangle";
+          shimmer.frequency.setValueAtTime(freq * 2, now);
+          shimmerGain.gain.setValueAtTime(volume * 0.2, now);
+
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(volume, now + 0.035);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+          osc.connect(gain);
+          shimmer.connect(shimmerGain);
+          shimmerGain.connect(gain);
+          gain.connect(audioCtx.destination);
+
+          osc.start(now);
+          shimmer.start(now);
+          osc.stop(now + duration);
+          shimmer.stop(now + duration);
+        } catch (e) {}
+      }
+
+      function playSparkleChime() {
+        [523.25, 659.25, 783.99, 1046.5].forEach((n, i) => {
+          setTimeout(() => playPianoNote(n, 0.75, 0.055), i * 65);
+        });
+      }
+
+      function toggleMusicBox(forcePlay = false) {
+        const label = document.getElementById("music-label");
+        const eq = document.getElementById("eq-bars");
+        const audioEl = document.getElementById("custom-audio-player");
+
+        if (isPlayingMusic && !forcePlay) {
+          isPlayingMusic = false;
+          clearInterval(musicInterval);
+          if (audioEl) audioEl.pause();
+          if (label) label.textContent = 'Play "Daylight"';
+          if (eq) eq.classList.remove("eq-playing");
+          return;
+        }
+
+        clearInterval(musicInterval);
+        isPlayingMusic = true;
+        if (label) label.textContent = "Playing: Daylight (Dec 31)";
+        if (eq) eq.classList.add("eq-playing");
+
+        if (audioEl && !audioEl.src) {
+          setupAudioSource();
+        }
+
+        if (useCustomAudioFile && audioEl && audioEl.src) {
+          audioEl.play().catch(() => {
+            useCustomAudioFile = false;
+            startBuiltInDaylightMelody();
+          });
+        } else {
+          startBuiltInDaylightMelody();
+        }
+      }
+
+      function startBuiltInDaylightMelody() {
+        clearInterval(musicInterval);
+        ensureAudioContext();
+
+        const seq = [
+          { note: 659.25, bass: 130.81 },
+          { note: 659.25, bass: null },
+          { note: 587.33, bass: null },
+          { note: 523.25, bass: null },
+          { note: 523.25, bass: 174.61 },
+          { note: 587.33, bass: null },
+          { note: 659.25, bass: null },
+          { note: 523.25, bass: null },
+          { note: 440.0, bass: 220.0 },
+          { note: 523.25, bass: null },
+          { note: 587.33, bass: null },
+          { note: 659.25, bass: null },
+          { note: 587.33, bass: 196.0 },
+          { note: 523.25, bass: null },
+          { note: 493.88, bass: null },
+          { note: 523.25, bass: null },
+        ];
+
+        let step = 0;
+        const playStep = () => {
+          if (!isPlayingMusic) return;
+          const item = seq[step];
+          playPianoNote(item.note, 1.15, 0.065);
+          if (item.bass) playPianoNote(item.bass, 2.2, 0.048);
+          step = (step + 1) % seq.length;
+        };
+
+        playStep();
+        musicInterval = setInterval(playStep, 540);
+      }
+
+      /* ==========================================================================
+       9. AMBIENT STARDUST & LAVENDER PETAL CANVAS
+       ========================================================================== */
+      const canvas = document.getElementById("magic-canvas");
+      const ctx = canvas.getContext("2d");
+      let ambientParticles = [];
+      let burstParticles = [];
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+
+      function initMagicCanvas() {
+        ambientParticles = [];
+        const count = Math.min(46, Math.floor(window.innerWidth / 22));
+        for (let i = 0; i < count; i++) {
+          ambientParticles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            size: Math.random() * 4.5 + 3,
+            speedY: Math.random() * 0.52 + 0.18,
+            speedX: (Math.random() - 0.5) * 0.3,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.025,
+            kind: Math.random() > 0.42 ? "star4" : "heart",
+            alpha: Math.random() * 0.65 + 0.25,
+          });
+        }
+        animateParticles();
+      }
+
+      function spawnBurstParticles(x, y, amount = 40) {
+        const colors = ["#fde68a", "#f59e0b", "#e9d8fd", "#f9a8d4", "#c4b5fd"];
+        for (let i = 0; i < amount; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = Math.random() * 5.8 + 1.5;
+          burstParticles.push({
+            x,
+            y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 1.2,
+            size: Math.random() * 5.5 + 3,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            life: 1.0,
+            decay: Math.random() * 0.02 + 0.014,
+            isHeart: Math.random() > 0.45,
+          });
+        }
+      }
+
+      function drawHeart(x, y, size, color, alpha) {
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.bezierCurveTo(
+          x - size,
+          y - size,
+          x - size * 1.6,
+          y + size * 0.4,
+          x,
+          y + size * 1.4,
+        );
+        ctx.bezierCurveTo(
+          x + size * 1.6,
+          y + size * 0.4,
+          x + size,
+          y - size,
+          x,
+          y,
+        );
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawFourPointStar(x, y, size, color, alpha) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        ctx.moveTo(0, -size * 1.5);
+        ctx.quadraticCurveTo(0, 0, size * 1.5, 0);
+        ctx.quadraticCurveTo(0, 0, 0, size * 1.5);
+        ctx.quadraticCurveTo(0, 0, -size * 1.5, 0);
+        ctx.quadraticCurveTo(0, 0, 0, -size * 1.5);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function animateParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        ambientParticles.forEach((p) => {
+          p.y -= p.speedY;
+          p.x += Math.sin(p.angle) * 0.4 + p.speedX;
+          p.angle += p.spin;
+
+          if (p.y < -15) {
+            p.y = canvas.height + 15;
+            p.x = Math.random() * canvas.width;
+          }
+
+          if (p.kind === "star4") {
+            drawFourPointStar(p.x, p.y, p.size, "#fde68a", p.alpha);
+          } else {
+            drawHeart(p.x, p.y, p.size * 0.85, "#e9d8fd", p.alpha * 0.85);
+          }
+        });
+
+        for (let i = burstParticles.length - 1; i >= 0; i--) {
+          const b = burstParticles[i];
+          b.x += b.vx;
+          b.y += b.vy;
+          b.vy += 0.06;
+          b.life -= b.decay;
+
+          if (b.life <= 0) {
+            burstParticles.splice(i, 1);
+            continue;
+          }
+
+          if (b.isHeart) {
+            drawHeart(b.x, b.y, b.size, b.color, b.life);
+          } else {
+            drawFourPointStar(b.x, b.y, b.size * 0.9, b.color, b.life);
+          }
+        }
+
+        requestAnimationFrame(animateParticles);
+      }
+    </script>
+  </body>
+</html>
